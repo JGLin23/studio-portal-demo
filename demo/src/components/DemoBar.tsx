@@ -24,7 +24,7 @@ export function DemoBar() {
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-4 gap-y-1 px-4 py-2 text-xs">
         <p>
           <Link href="/" className="font-semibold text-white hover:underline">
-            FIT3048 demo
+            Writing service demo
           </Link>
           <span className="hidden sm:inline"> · my parts only · mock data, no database, no logins</span>
         </p>

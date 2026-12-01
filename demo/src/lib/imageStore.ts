@@ -6,7 +6,7 @@
  *   "{id}_wm.jpg" -> Cloudflare R2 object served by the CDN (watermarked, shown publicly)
  * Stored in IndexedDB so images survive reloads; falls back to memory if IndexedDB is unavailable.
  */
-const DB_NAME = "fit3048-demo-images";
+const DB_NAME = "writing-service-demo-images";
 const STORE = "images";
 const memory = new Map<string, Blob>();
 
