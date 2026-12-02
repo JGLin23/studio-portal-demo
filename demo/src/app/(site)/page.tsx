@@ -46,7 +46,7 @@ export default function HomePage() {
   return (
     <div>
       <section className="max-w-3xl">
-        <p className="text-xs font-semibold tracking-wider text-indigo-700 uppercase">FIT3048 · Team 123 · Industry project</p>
+        <p className="text-xs font-semibold tracking-wider text-indigo-700 uppercase">Industry project · university team, real client</p>
         <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
           My parts of a photography and writing-services website
         </h1>

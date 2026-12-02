@@ -4,9 +4,9 @@ import { NoticeProvider } from "@/components/Notices";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: "FIT3048 Demo", template: "%s · FIT3048 Demo" },
+  title: { default: "Writing service demo", template: "%s · Writing service demo" },
   description:
-    "Interactive demo of my FIT3048 project parts: writing service with admin dashboard, client-admin chat, and photo sales with watermarking. Mock data only.",
+    "Interactive demo of three parts of a client website: writing service with admin dashboard, client-admin chat, and photo sales with watermarking. Mock data only.",
 };
 
 export const viewport: Viewport = {

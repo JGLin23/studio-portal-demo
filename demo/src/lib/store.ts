@@ -9,7 +9,7 @@ import type { DemoState } from "./types";
  * State lives in localStorage, so two browser windows (client + admin)
  * see the same data. The `storage` event keeps other tabs in sync.
  */
-const KEY = "fit3048-demo-state";
+const KEY = "writing-service-demo-state";
 
 let state: DemoState | null = null;
 const listeners = new Set<() => void>();
