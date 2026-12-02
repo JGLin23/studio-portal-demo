@@ -1,6 +1,6 @@
-# Writing service, chat and photo sales — demo
+# Studio portal — demo
 
-[![CI](https://github.com/JGLin23/writing-service-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/JGLin23/writing-service-demo/actions/workflows/ci.yml)
+[![CI](https://github.com/JGLin23/studio-portal-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/JGLin23/studio-portal-demo/actions/workflows/ci.yml)
 [![Live demo](https://img.shields.io/badge/live-demo-brightgreen)](https://writing-service-demo.vercel.app)
 
 A student team built a photography-sales and writing-services website for a real client — an
